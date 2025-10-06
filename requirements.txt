@@ -1,0 +1,9 @@
+streamlit
+pandas
+numpy
+plotly
+joblib
+seaborn
+matplotlib
+pymango[srv]
+python-dotenv
